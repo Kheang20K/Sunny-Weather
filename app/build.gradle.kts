@@ -67,4 +67,7 @@ dependencies {
 
     implementation("androidx.recyclerview:recyclerview:1.4.0")
 
+//view pager
+    implementation("androidx.viewpager2:viewpager2:1.1.0")
+    implementation("com.tbuonomo:dotsindicator:5.1.0")
 }
